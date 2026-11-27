@@ -1,0 +1,331 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10091d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+header {
+    background: #080512;
+    padding: 20px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo, footer h2 {
+    color: white;
+    font-size: 27px;
+}
+
+.logo span, footer span {
+    color: #c026ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c026ff;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    min-height: 550px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #160927, #32105b);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #e36aff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #d34aff;
+}
+
+.hero-content > p:not(.tagline) {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 400px;
+    max-width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #a020f0;
+}
+
+.btn {
+    display: inline-block;
+    background: #c026ff;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8b00cc;
+    transform: scale(1.05);
+}
+
+/* General Sections */
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-title span {
+    color: #c026ff;
+}
+
+.section-description {
+    color: #c8b8d8;
+    margin-bottom: 40px;
+}
+
+/* Anime Cards */
+.anime-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.anime-card {
+    background: #20132e;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s;
+    border: 1px solid #51256b;
+}
+
+.anime-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #c026ff;
+}
+
+.anime-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #e36aff;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    margin-bottom: 12px;
+    color: #d6c9e0;
+    line-height: 1.5;
+}
+
+.card-content button,
+.subscribe button {
+    background: #c026ff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card-content button:hover,
+.subscribe button:hover {
+    background: #8b00cc;
+}
+
+/* Upcoming Anime */
+.upcoming {
+    background: linear-gradient(135deg, #240b40, #4b1671);
+}
+
+.upcoming-box {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 45px 25px;
+    border: 2px solid #d34aff;
+    border-radius: 15px;
+}
+
+.upcoming-box h2 {
+    font-size: 32px;
+    color: #e36aff;
+    margin-bottom: 20px;
+}
+
+.upcoming-box p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.release-date {
+    color: #e36aff;
+    font-weight: bold;
+}
+
+/* About */
+.about {
+    max-width: 950px;
+    margin: auto;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 2;
+    color: #d6c9e0;
+}
+
+/* Newsletter */
+.newsletter {
+    background: #20132e;
+}
+
+.newsletter h2 {
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    margin-bottom: 20px;
+}
+
+.subscribe {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.subscribe input {
+    width: 300px;
+    max-width: 100%;
+    padding: 14px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+/* Footer */
+footer {
+    background: #080512;
+    padding: 35px;
+    text-align: center;
+}
+
+footer p {
+    color: #c8b8d8;
+    margin-top: 12px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #080512;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .anime-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+}

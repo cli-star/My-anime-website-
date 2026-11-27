@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Animeinfinit Studios | Discover New Anime</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ANIME<span>VERSE</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#latest">Latest Anime</a></li>
+                <li><a href="#upcoming">Upcoming</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO ANIMEVERSE STUDIOS</p>
+
+            <h1>ENTER A WORLD<br>OF <span>ANIME</span></h1>
+
+            <p>
+                Discover amazing adventures, powerful heroes,
+                unforgettable stories and exciting new anime
+                releases. Your anime journey starts here!
+            </p>
+
+            <a href="#latest" class="btn">EXPLORE ANIME</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=900"
+                alt="Anime inspired artwork">
+        </div>
+
+    </section>
+
+    <!-- Latest Anime -->
+    <section class="section" id="latest">
+
+        <h2 class="section-title">LATEST <span>RELEASES</span></h2>
+
+        <p class="section-description">
+            Discover our newest anime adventures.
+        </p>
+
+        <div class="anime-container">
+
+            <div class="anime-card">
+                <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=500"
+                     alt="Anime adventure artwork">
+
+                <div class="card-content">
+                    <h3>Shadow Warriors</h3>
+                    <p>Action | Adventure</p>
+                    <p>A young warrior discovers a hidden power that could save his world.</p>
+                    <button onclick="showTrailer('Shadow Warriors')">
+                        WATCH TRAILER
+                    </button>
+                </div>
+            </div>
+
+            <div class="anime-card">
+                <img src="https://images.unsplash.com/photo-1614583225154-5fcdda07019e?w=500"
+                     alt="Anime fantasy artwork">
+
+                <div class="card-content">
+                    <h3>Kingdom of Dreams</h3>
+                    <p>Fantasy | Drama</p>
+                    <p>A magical journey through a mysterious kingdom full of secrets.</p>
+                    <button onclick="showTrailer('Kingdom of Dreams')">
+                        WATCH TRAILER
+                    </button>
+                </div>
+            </div>
+
+            <div class="anime-card">
+                <img src="https://images.unsplash.com/photo-1601850494422-3cf14624b0b3?w=500"
+                     alt="Anime character artwork">
+
+                <div class="card-content">
+                    <h3>Cyber Legends</h3>
+                    <p>Sci-Fi | Action</p>
+                    <p>Young heroes fight to protect humanity in a futuristic world.</p>
+                    <button onclick="showTrailer('Cyber Legends')">
+                        WATCH TRAILER
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Upcoming Anime -->
+    <section class="section upcoming" id="upcoming">
+
+        <h2 class="section-title">COMING <span>SOON</span></h2>
+
+        <div class="upcoming-box">
+            <h2>THE RISE OF THE LAST HERO</h2>
+
+            <p>
+                A new generation of heroes. A forgotten ancient power.
+                One final battle that will change everything.
+            </p>
+
+            <p class="release-date">COMING SOON - 2027</p>
+
+            <button class="btn" onclick="notifyRelease()">
+                NOTIFY ME
+            </button>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+
+        <h2 class="section-title">ABOUT <span>US</span></h2>
+
+        <p>
+            AnimeVerse Studios is a fictional anime entertainment
+            company dedicated to bringing exciting stories,
+            creative characters and unforgettable adventures
+            to anime lovers around the world.
+
+            Our mission is to entertain, inspire and connect
+            anime fans through amazing storytelling.
+        </p>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter">
+
+        <h2>JOIN THE ANIMEVERSE COMMUNITY</h2>
+
+        <p>Subscribe to receive news about new anime releases.</p>
+
+        <div class="subscribe">
+            <input type="email" id="email"
+                   placeholder="Enter your email address">
+
+            <button onclick="subscribe()">SUBSCRIBE</button>
+        </div>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>ANIME<span>VERSE</span> STUDIOS</h2>
+
+        <p>Bringing Anime Worlds to Life.</p>
+
+        <p>© 2026 AnimeVerse Studios. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
